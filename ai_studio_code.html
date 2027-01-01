@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Solar Physics — Grades 7 &amp; 8 Handouts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </span>
+        <div>
+          <span class="brand-name">Auto Solar Physics</span>
+          <span class="brand-sub">Grades 7–8 Lecture Notes &amp; Handouts</span>
+        </div>
+      </a>
+
+      <div class="nav-controls">
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input id="search-input" type="search" placeholder="Search handouts (e.g. Newton, circuits)..." aria-label="Search handouts" />
+        </div>
+        <button id="theme-toggle" class="icon-btn" type="button" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+          <span id="theme-icon">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Academic Hero Banner -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-meta">
+        <span class="badge">Middle School Physics</span>
+        <span class="badge badge-outline">Grades 7 &amp; 8</span>
+        <span class="badge badge-outline" id="total-count">0 Handouts</span>
+      </div>
+      <h1>Physics Handouts &amp; Concepts</h1>
+      <p class="hero-desc">
+        Self-contained PDF notes covering core physics topics—from mechanics and thermodynamics to
+        waves, electromagnetism, and solar energy. Designed for clear intuition and easy reading.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Two-Column University Layout -->
+  <div class="container main-layout">
+    <!-- Left Sticky Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-block">
+        <div class="sidebar-title">Sections</div>
+        <nav id="section-nav" class="section-nav"></nav>
+      </div>
+
+      <div class="sidebar-block">
+        <div class="sidebar-title">Filter by Grade</div>
+        <div class="grade-filters">
+          <button class="filter-chip active" data-grade="all">All Grades</button>
+          <button class="filter-chip" data-grade="7">Grade 7</button>
+          <button class="filter-chip" data-grade="8">Grade 8</button>
+        </div>
+      </div>
+
+      <div class="sidebar-note">
+        <strong>How to use these notes:</strong>
+        Read one section at a time, sketch the diagrams on paper, and try every example problem before checking answers.
+      </div>
+    </aside>
+
+    <!-- Right Handouts Directory -->
+    <main id="handouts-container" class="content"></main>
+  </div>
+
+  <!-- Built-in Modern PDF Viewer Modal -->
+  <div id="pdf-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span id="modal-code" class="code-pill">M1</span>
+          <h3 id="modal-title">Handout Title</h3>
+        </div>
+        <div class="modal-actions">
+          <a id="modal-newtab" class="btn btn-secondary" href="#" target="_blank" rel="noopener">Open in New Tab ↗</a>
+          <a id="modal-download" class="btn btn-primary" href="#" download>Download PDF</a>
+          <button id="modal-close" class="btn-close" type="button" aria-label="Close PDF viewer">✕</button>
+        </div>
+      </div>
+      <div class="mobile-tip">
+        On phones, tap <strong>Open in New Tab ↗</strong> if scrolling is limited.
+      </div>
+      <div class="modal-body">
+        <iframe id="pdf-frame" title="PDF Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>Auto Solar Physics</strong> • Grades 7–8 Physics Handouts</span>
+      <span>Academic PDF Archive</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

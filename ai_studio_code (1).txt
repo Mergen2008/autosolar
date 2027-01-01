@@ -1,0 +1,10 @@
+# Auto Solar Physics
+
+Grades 7–8 Physics Handouts & Lecture Notes archive.
+
+## Sections
+- **01. Mechanics**
+- **02. Heat & Matter**
+- **03. Waves, Sound & Optics**
+- **04. Electricity & Magnetism**
+- **05. Solar & Space Physics**
